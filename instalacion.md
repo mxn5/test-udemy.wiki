@@ -1,1 +1,1 @@
-`yum install httpd`
+instalacion `yum install httpd`
